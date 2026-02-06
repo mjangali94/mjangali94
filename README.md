@@ -105,14 +105,6 @@ I enjoy building things that are **fast, measurable, and actually used**.
 
 ---
 
-## 📈 GitHub Stats
-
-![Mostafa's GitHub stats](https://github-readme-stats.vercel.app/api?username=mjangali94&show_icons=true&hide_rank=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mjangali94&layout=compact)
-
----
-
 ## 🏆 Highlights
 
 - IEEE **Transactions on Software Engineering** — 2023  
